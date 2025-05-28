@@ -1,5 +1,3 @@
-# WAPI
-
 WAPI is a browser extension that enables quick searches on Wikidata by leveraging the Wikidata API. Once a candidate is found, its ID can be easily copied and pasted wherever needed. 
 
 The extension offers three main features:
@@ -7,10 +5,8 @@ The extension offers three main features:
 - Search for properties related to a given starting property;
 - A router to bypass CORS restrictions (e.g., for [WikiPlayground](https://labaib.github.io/WikiPlayground2.0/))
 
-## How it works
 
-
-### Items search
+# Items search
 
 Item search is performed by querying the Wikidata REST API Endpoint `https://www.wikidata.org/w/api.php`. 
 
@@ -26,7 +22,7 @@ The query includes the following parameters:
 
 
 
-### Related properties search
+# Related properties search
 
 This feature allows you to retrieve semantically related properties to a given starting property in Wikidata, using a SPARQL query:
 
@@ -62,7 +58,7 @@ VALUES ?property { wdt:P50 wdt:P2679 wdt:P8242 }
 ```
 
 
-### Router
+# Router
 
 For web applications running in the browser (e.g., GitHub Pages), it is necessary to bypass the CORS restrictions enforced by Wikidata.
 To avoid relying on a backend server, the extension—considered a trusted origin—performs the API calls on behalf of the web page and returns the retrieved data back to it.
