@@ -14,8 +14,8 @@ Item search is performed by querying the Wikidata REST API Endpoint `https://www
 The query includes the following parameters:
 - `action=wbsearchentities`
 - `search={input_label}`
-- `language=en` (edit for other languages: `en`, `it`, `ge`...)
-- `uselang=en` (edit for other languages: `en`, `it`, `ge`...)
+- `language=en` (edit for other languages: `en`, `it`, `de`...)
+- `uselang=en` (edit for other languages: `en`, `it`, `de`...)
 - `type=item`
 - `limit=10` (edit for more results)
 - `format=json`
