@@ -70,7 +70,7 @@ The following diagram illustrates how the extension acts as a proxy to bypass CO
 ```
 +-----------------+        postMessage         +-------------------+         HTTP Request          +---------------+
 |                 | ------------------------>  |                   | ---------------------------> |                |
-|  Web Page (e.g. |                            |  Extension (BG/CI)|                              |   Wikidata API |
+|  Web Page (e.g. |                            |        WAPI       |                              |   Wikidata API |
 | GitHub Pages)   |                            |                   | <--------------------------- |                |
 |                 | <------------------------  |                   |         HTTP Response        |                |
 +-----------------+        postMessage         +-------------------+                              +----------------+
